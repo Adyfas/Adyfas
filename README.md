@@ -30,4 +30,7 @@ Hi there! 👋  <br>I'm **Adyfas**,  a passionate **Fullstack Web Developer** wh
 ---
 [![](https://visitcount.itsvg.in/api?id=Adyfas&icon=6&color=6)](https://visitcount.itsvg.in)
 
+---
+![Recap git](./recap.png)
+
 <!-- GPRM --!>
